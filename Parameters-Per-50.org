@@ -1,0 +1,22 @@
+Per-50
+|Parameter|Value|Units|Paper
+|RA|03:29:07.76|h: m :s|Enoch, Melissa L. et al. (2009) http://adsabs.harvard.edu/abs/2009ApJ...692..973E|
+|DEC|+31:21:57.2|deg:arcmin:arcsec|
+|RA|52.28233|deg|
+|DEC|31.36589|deg|
+|Bolometric Temperature|254(23)|K|
+|Bolometric Luminosity|10.0(3.0)|Solar Lum.|
+|AlphaIR|2.18(0.1)||Note:Saturated at either 24 μm or 70 μm so Lbol is likely an underestimate, but the IRAS beam is too confused to measure reliable 25 μm or 60 μm fluxes.|
+|Envelope Mass|1.62(0.16)|Solar Masses|
+|Alphac2d|2.30||Kaisa E. Young et al. 2015|
+|IRAC 3.6 μm|1000(110)|mJy|
+|IRAC 3.6 μm|1000(110)|mJy|
+
+SED from Enoch
+[[http://iopscience.iop.org/0004-637X/692/2/973/downloadHRFigure/figure/apj296687f7_c]]
+
+SMA data
+|230 GHz-subcompact|yes|
+|345 GHz-subcompact|yes|
+|230 GHz-extended|yes|
+|345 GHz-extended|no|
