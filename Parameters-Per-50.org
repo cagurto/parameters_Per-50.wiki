@@ -1,6 +1,6 @@
 Per-50
 |Parameter|Value|Units|Paper
-|RA|03:29:07.76|h: m :s|Enoch, Melissa L. et al. (2009) http://adsabs.harvard.edu/abs/2009ApJ...692..973E|
+|RA|03:29:07.76|h: m :s|Enoch, Melissa L. et al. (2009) [[http://adsabs.harvard.edu/abs/2009ApJ...692..973E]]|
 |DEC|+31:21:57.2|deg:arcmin:arcsec|
 |RA|52.28233|deg|
 |DEC|31.36589|deg|
@@ -8,9 +8,33 @@ Per-50
 |Bolometric Luminosity|10.0(3.0)|Solar Lum.|
 |AlphaIR|2.18(0.1)||Note:Saturated at either 24 μm or 70 μm so Lbol is likely an underestimate, but the IRAS beam is too confused to measure reliable 25 μm or 60 μm fluxes.|
 |Envelope Mass|1.62(0.16)|Solar Masses|
-|Alphac2d|2.30||Kaisa E. Young et al. 2015|
+|Alphac2d|2.30||Kaisa E. Young et al. 2015 [[http://iopscience.iop.org/article/10.1088/0004-6256/150/2/40/pdf]]|
 |IRAC 3.6 μm|1000(110)|mJy|
-|IRAC 3.6 μm|1000(110)|mJy|
+|IRAC 4.5 μm|2400(230)|mJy|
+|IRAC 5.8 μm|3900(360)|mJy|
+|IRAC 8.0 μm|3400(330)|mJy|
+|MIPS 24 μm|---|mJy|
+|MIPS 70 μm|50000(5300)|mJy|
+|F_int 850 μm|1.96|Jy|J. Hatchell et al. 2007: SCUBA Perseus survey [[http://www.aanda.org/articles/aa/pdf/2007/24/aa6466-06.pdf]]|
+|Effective radius 850|23|arcsec|Note: effective radius is √A/π where A is the clump area)|
+|L_bol|19.1|Solar Lum.|
+|M_env|5.5|Solar Mas.|Note: calculated at 10 K|
+|T_bol|124|K|
+|Name|NGC 1333 SK29|
+|size a b|8.0 x 5.5|arcsec|Sandell & Knee 2001, [[http://iopscience.iop.org/article/10.1086/318060/pdf]]|
+|P.A|+11|deg|
+|Int. Flux Density 850 μm|0.32|Jy|
+|Int. Flux Density 450 μm|1.21|Jy|
+|Beta|0.73||
+|Total Mass|0.04|Solar Masses|
+|Int. Flux 8mm|1.620 ± 0.031|mJy|Tobin et al. 2016 (VANDAM). II. Multiplicity of Protostars in the Perseus Molecular Cloud [[http://adsabs.harvard.edu/abs/2016ApJ...818...73T]]|
+|Peak Flux 8mm|1.274|mJy|
+|rms 8mm|0.014|mJy|
+|Int. Flux 10mm|1.063 ± 0.024|mJy|
+|Peak Flux 10mm|0.918|mJy|
+|rms 10mm|0.012|mJy|
+|Sp. Index Int.|1.749 ± 0.015|
+|Sp. Index Peak|1.36 ± 0.005|
 
 SED from Enoch
 [[http://iopscience.iop.org/0004-637X/692/2/973/downloadHRFigure/figure/apj296687f7_c]]
