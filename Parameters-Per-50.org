@@ -33,9 +33,14 @@ Per-50
 |Int. Flux 10mm|1.063 ± 0.024|mJy|
 |Peak Flux 10mm|0.918|mJy|
 |rms 10mm|0.012|mJy|
-|Sp. Index Int.|1.749 ± 0.015|
-|Sp. Index Peak|1.36 ± 0.005|
-
+|Sp. Index Int.|1.749 ± 0.015||
+|Sp. Index Peak|1.36 ± 0.005||
+|Deconvolved Size|137 x 53|mas x mas|Segura-Cox, 2016 VANDAM [[http://iopscience.iop.org/article/10.3847/2041-8205/817/2/L14/pdf]]|
+|Disk P.A.| 170.0 ± 0.3|deg|Note: Sizes and angles are measured from image-plane 2D Gaussian fits. Angles are measured counterclockwise from north. Uncertainties on the deconvolved sizes are ∼5.0 mas|
+|Disk inclination|67(10)|deg|
+|F 8mm|1664.9 ± 12.5|μJy|
+|Disk mass|0.18–0.36|Solar Mass|
+|F>1700 klambda|133.2|μJy|
 SED from Enoch
 [[http://iopscience.iop.org/0004-637X/692/2/973/downloadHRFigure/figure/apj296687f7_c]]
 
