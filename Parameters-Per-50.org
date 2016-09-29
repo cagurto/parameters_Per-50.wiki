@@ -41,6 +41,7 @@ Per-50
 |F 8mm|1664.9 ± 12.5|μJy|
 |Disk mass|0.18–0.36|Solar Mass|
 |F>1700 klambda|133.2|μJy|
+|Rc|21.9-25.7|AU|Note: Rc is a characteristic radius at which there is significant optical depth and disk material,making it a proxy for outer disk radius
 SED from Enoch
 [[http://iopscience.iop.org/0004-637X/692/2/973/downloadHRFigure/figure/apj296687f7_c]]
 
