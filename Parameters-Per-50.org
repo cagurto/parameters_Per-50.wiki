@@ -45,6 +45,9 @@ Per-50
 SED from Enoch
 [[http://iopscience.iop.org/0004-637X/692/2/973/downloadHRFigure/figure/apj296687f7_c]]
 
+Single protostar
+[[http://www.aanda.org/articles/aa/pdf/2016/08/aa28247-16.pdf]]
+
 SMA data
 |230 GHz-subcompact|yes|
 |345 GHz-subcompact|yes|
