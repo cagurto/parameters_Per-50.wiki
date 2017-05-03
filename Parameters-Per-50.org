@@ -53,3 +53,10 @@ SMA data
 |345 GHz-subcompact|yes|
 |230 GHz-extended|yes|
 |345 GHz-extended|no|
+
+Data SMA
+
+Frequency|346.58138|
+Total observing time|3.30 hours|
+Bandpass calibrator|3c454.3, 3c84|
+Flux calibrator|Uranus|
