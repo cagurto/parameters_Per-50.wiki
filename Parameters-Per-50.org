@@ -56,11 +56,14 @@ SMA data
 
 Data SMA
 
-|Frequency|346.58138 GHz|
-|Total observing time|3.30 hours|
-|Beam|3.349E+00 x 2.131E+00 arcsec|
-|pa|-3.014E+01 degrees|
+|Frequency|346.58138 GHz|219.65313 GHz|
+|Total observing time|3.30 hours|4.17 hours|
+|Beam|3.349E+00 x 2.131E+00 arcsec|1.717 x 1.4027 arcsec|
+|pa|-30.14 degrees|72.03|
 
+CALIBRATION
 |Calibration|230 GHz|
 |Bandpass calibrator|3c454.3, 3c84|
 |Flux calibrator|Uranus|
+
+
